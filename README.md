@@ -42,7 +42,8 @@ herramientas internas para empresas reales, desde la maqueta hasta la base de da
 ## Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,supabase,n8n,wordpress,netlify,figma,git,github,vscode&perline=11" />
+  <img height="48" src="https://skillicons.dev/icons?i=html,css,js,supabase,wordpress,netlify,figma,git,github,vscode" alt="HTML, CSS, JavaScript, Supabase, WordPress, Netlify, Figma, Git, GitHub y Visual Studio Code" />
+  <img height="48" src="n8n.svg" alt="n8n" />
 </p>
 
 ---
@@ -72,10 +73,6 @@ herramientas internas para empresas reales, desde la maqueta hasta la base de da
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jaimemamalla&theme=tokyo-night&hide_border=true&area=true&custom_title=Actividad%20de%20contribuciones" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaimemamalla/Jaimemamalla/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jaimemamalla/Jaimemamalla/output/github-contribution-grid-snake.svg" />
@@ -91,7 +88,6 @@ En la empresa trabajo desde la cuenta **[@Tesserers](https://github.com/Tesserer
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tesserers&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=es" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tesserers&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
 </p>
 
 <p align="center">
