@@ -13,6 +13,18 @@
 
 ---
 
+## Mi portfolio
+
+<a href="https://jaimemamalla.github.io/Portfolio/">
+  <img width="100%" src="portfolio.gif" alt="Portada del portfolio de Jaime Amaya y recorrido por sus proyectos web" />
+</a>
+
+Mis webs, el diseño gráfico, el 3D, la fotografía y el vídeo, todo en un mismo sitio.
+
+**[Ver el portfolio](https://jaimemamalla.github.io/Portfolio/)**
+
+---
+
 ## Sobre mí
 
 Estudio el **Grado en Diseño Multimedia y Gráfico** y me muevo entre el diseño y el código:
@@ -93,6 +105,9 @@ En la empresa trabajo desde la cuenta **[@Tesserers](https://github.com/Tesserer
 <p align="center">
   <a href="https://www.linkedin.com/in/jaime-amaya-s%C3%A1nchez-43126227a/">
     <img src="https://img.shields.io/badge/LinkedIn-Jaime%20Amaya%20S%C3%A1nchez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" />
+  </a>
+  <a href="https://jaimemamalla.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Ver%20la%20web-f0141c?style=for-the-badge&labelColor=1a1b27" alt="Ver el portfolio" />
   </a>
 </p>
 
